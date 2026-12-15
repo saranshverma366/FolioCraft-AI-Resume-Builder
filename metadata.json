@@ -1,0 +1,6 @@
+{
+  "name": "FolioCraft — AI Resume Builder",
+  "description": "Create professional, ATS-friendly resumes tailored to your career goals and job descriptions with Google Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
